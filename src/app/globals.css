@@ -24,3 +24,594 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
+/* ========================================
+   SLEEK MODERN SCROLLBAR DESIGN
+   ======================================== */
+
+/* Main scrollbar container */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+    background: transparent;
+}
+
+/* Scrollbar track (the background groove) */
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    margin: 2px;
+}
+
+/* Scrollbar handle (the draggable part) */
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        135deg,
+        rgba(59, 130, 246, 0.6) 0%,
+        rgba(139, 92, 246, 0.6) 50%,
+        rgba(6, 182, 212, 0.6) 100%
+    );
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 
+        0 2px 8px rgba(59, 130, 246, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Scrollbar handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(
+        135deg,
+        rgba(59, 130, 246, 0.8) 0%,
+        rgba(139, 92, 246, 0.8) 50%,
+        rgba(6, 182, 212, 0.8) 100%
+    );
+    transform: scaleY(1.1);
+    box-shadow: 
+        0 4px 16px rgba(59, 130, 246, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Scrollbar handle when being dragged */
+::-webkit-scrollbar-thumb:active {
+    background: linear-gradient(
+        135deg,
+        rgba(59, 130, 246, 0.9) 0%,
+        rgba(139, 92, 246, 0.9) 50%,
+        rgba(6, 182, 212, 0.9) 100%
+    );
+    transform: scaleY(1.2);
+    box-shadow: 
+        0 6px 24px rgba(59, 130, 246, 0.35),
+        inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Corner where horizontal and vertical scrollbars meet */
+::-webkit-scrollbar-corner {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+}
+
+/* ========================================
+   ENHANCED THEME VARIATIONS
+   ======================================== */
+
+/* Dark theme scrollbar (for dark sections) */
+.dark-theme ::-webkit-scrollbar-track,
+.bg-gray-900 ::-webkit-scrollbar-track,
+.hero-slider ::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.dark-theme ::-webkit-scrollbar-thumb,
+.bg-gray-900 ::-webkit-scrollbar-thumb,
+.hero-slider ::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.1) 0%,
+        rgba(59, 130, 246, 0.3) 50%,
+        rgba(139, 92, 246, 0.3) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme ::-webkit-scrollbar-thumb:hover,
+.bg-gray-900 ::-webkit-scrollbar-thumb:hover,
+.hero-slider ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.15) 0%,
+        rgba(59, 130, 246, 0.5) 50%,
+        rgba(139, 92, 246, 0.5) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ========================================
+   ULTRA-THIN SCROLLBAR VARIANT
+   ======================================== */
+
+.thin-scrollbar ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+.thin-scrollbar ::-webkit-scrollbar-track {
+    background: transparent;
+    margin: 0;
+}
+
+.thin-scrollbar ::-webkit-scrollbar-thumb {
+    background: rgba(59, 130, 246, 0.4);
+    border-radius: 2px;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.thin-scrollbar ::-webkit-scrollbar-thumb:hover {
+    background: rgba(59, 130, 246, 0.7);
+    width: 6px;
+}
+
+/* ========================================
+   GLASSMORPHISM SCROLLBAR VARIANT
+   ======================================== */
+
+.glass-scrollbar ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+.glass-scrollbar ::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+}
+
+.glass-scrollbar ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(30px);
+    box-shadow: 
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.glass-scrollbar ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        0 6px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================
+   FIREFOX SCROLLBAR SUPPORT
+   ======================================== */
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(59, 130, 246, 0.6) rgba(0, 0, 0, 0.05);
+}
+
+.dark-theme *,
+.bg-gray-900 *,
+.hero-slider * {
+    scrollbar-color: rgba(255, 255, 255, 0.2) rgba(255, 255, 255, 0.05);
+}
+
+/* ========================================
+   HOVER ZONE ENHANCEMENT
+   ======================================== */
+
+/* Expand hover area for better UX */
+::-webkit-scrollbar:hover {
+    width: 12px;
+    transition: width 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-size: 200% 200%;
+    animation: scrollbar-gradient 2s ease infinite;
+}
+
+@keyframes scrollbar-gradient {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE SCROLLBARS
+   ======================================== */
+
+@media (max-width: 768px) {
+    ::-webkit-scrollbar {
+        width: 3px;
+        height: 3px;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+        border-radius: 2px;
+        border: none;
+    }
+    
+    /* Hide scrollbars on mobile by default, show on scroll */
+    ::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .scrollable:hover::-webkit-scrollbar,
+    .scrollable:focus::-webkit-scrollbar,
+    .scrollable:active::-webkit-scrollbar {
+        display: block;
+    }
+}
+
+/* ========================================
+   HIGH CONTRAST MODE SUPPORT
+   ======================================== */
+
+@media (prefers-contrast: high) {
+    ::-webkit-scrollbar-thumb {
+        background: #007acc;
+        border: 2px solid #ffffff;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+        background: #005a9e;
+    }
+    
+    ::-webkit-scrollbar-track {
+        background: #f0f0f0;
+        border: 1px solid #cccccc;
+    }
+}
+
+/* ========================================
+   REDUCED MOTION SUPPORT
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    ::-webkit-scrollbar-thumb {
+        transition: none;
+        animation: none;
+    }
+    
+    ::-webkit-scrollbar:hover {
+        transition: none;
+    }
+}
+
+/* ========================================
+   CUSTOM SCROLLBAR UTILITIES
+   ======================================== */
+
+/* Hide scrollbar completely */
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* Custom colored scrollbars */
+.scrollbar-blue ::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.scrollbar-purple ::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+}
+
+.scrollbar-green ::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #10b981, #047857);
+}
+
+.scrollbar-gradient ::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        135deg,
+        #ff6b6b,
+        #4ecdc4,
+        #45b7d1,
+        #96ceb4,
+        #feca57
+    );
+    background-size: 300% 300%;
+    animation: scrollbar-rainbow 3s ease infinite;
+}
+
+@keyframes scrollbar-rainbow {
+    0%, 100% { background-position: 0% 50%; }
+    25% { background-position: 100% 0%; }
+    50% { background-position: 100% 100%; }
+    75% { background-position: 0% 100%; }
+}
+
+
+
+                /* Dissolving Pattern Animations */
+                @keyframes dissolve-pixelate {
+                    0% { 
+                        filter: pixelate(20px) opacity(0.3);
+                        transform: scale(1.1);
+                        clip-path: polygon(
+                            0% 0%, 20% 0%, 20% 20%, 40% 20%, 40% 40%, 
+                            60% 40%, 60% 60%, 80% 60%, 80% 80%, 100% 80%, 
+                            100% 100%, 0% 100%
+                        );
+                    }
+                    50% {
+                        filter: pixelate(5px) opacity(0.8);
+                        transform: scale(1.08);
+                        clip-path: polygon(
+                            0% 0%, 50% 0%, 50% 25%, 75% 25%, 75% 50%, 
+                            100% 50%, 100% 75%, 100% 100%, 0% 100%
+                        );
+                    }
+                    100% { 
+                        filter: pixelate(0px) opacity(1);
+                        transform: scale(1.05);
+                        clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+                    }
+                }
+                    
+                
+                @keyframes dissolve-waves {
+                    0% { 
+                        transform: scale(1.1);
+                        opacity: 0.3;
+                        clip-path: circle(10% at 50% 100%);
+                        filter: blur(8px);
+                    }
+                    25% {
+                        clip-path: ellipse(30% 20% at 50% 80%);
+                        filter: blur(5px);
+                    }
+                    50% {
+                        clip-path: ellipse(60% 40% at 50% 60%);
+                        filter: blur(3px);
+                        opacity: 0.7;
+                    }
+                    75% {
+                        clip-path: ellipse(80% 70% at 50% 40%);
+                        filter: blur(1px);
+                        opacity: 0.9;
+                    }
+                    100% { 
+                        transform: scale(1.05);
+                        opacity: 1;
+                        clip-path: ellipse(100% 100% at 50% 50%);
+                        filter: blur(0px);
+                    }
+                }
+                
+                @keyframes dissolve-radial {
+                    0% { 
+                        transform: scale(1.15) rotate(2deg);
+                        opacity: 0.2;
+                        clip-path: circle(5% at 50% 50%);
+                        filter: brightness(1.5) contrast(1.2);
+                    }
+                    20% {
+                        clip-path: circle(15% at 50% 50%);
+                        filter: brightness(1.3) contrast(1.1);
+                    }
+                    40% {
+                        clip-path: circle(35% at 50% 50%);
+                        opacity: 0.6;
+                        filter: brightness(1.2) contrast(1.05);
+                    }
+                    60% {
+                        clip-path: circle(55% at 50% 50%);
+                        opacity: 0.8;
+                        filter: brightness(1.1) contrast(1.02);
+                    }
+                    80% {
+                        clip-path: circle(75% at 50% 50%);
+                        opacity: 0.95;
+                        filter: brightness(1.05) contrast(1.01);
+                    }
+                    100% { 
+                        transform: scale(1.05) rotate(0deg);
+                        opacity: 1;
+                        clip-path: circle(100% at 50% 50%);
+                        filter: brightness(1) contrast(1);
+                    }
+                }
+                
+                @keyframes slide-up {
+                    from {
+                        opacity: 0;
+                        transform: translateY(30px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                
+                @keyframes gradient {
+                    0%, 100% { background-position: 0% 50%; }
+                    50% { background-position: 100% 50%; }
+                }
+                
+                @keyframes float-slow {
+                    0%, 100% { transform: translateY(0px) translateX(0px) scale(1); }
+                    33% { transform: translateY(-25px) translateX(15px) scale(1.1); }
+                    66% { transform: translateY(-12px) translateX(-12px) scale(0.9); }
+                }
+                
+                @keyframes float-medium {
+                    0%, 100% { transform: translateY(0px) scale(1) rotate(0deg); }
+                    50% { transform: translateY(-20px) scale(1.2) rotate(180deg); }
+                }
+                
+                @keyframes float-fast {
+                    0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+                    25% { transform: translateY(-12px) rotate(90deg) scale(1.1); }
+                    50% { transform: translateY(-24px) rotate(180deg) scale(0.8); }
+                    75% { transform: translateY(-12px) rotate(270deg) scale(1.1); }
+                }
+                
+                /* Apply dissolving animations */
+                .animate-dissolve-pixelate {
+                    animation: dissolve-pixelate 2.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+                }
+                
+                .animate-dissolve-waves {
+                    animation: dissolve-waves 2.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+                }
+                
+                .animate-dissolve-radial {
+                    animation: dissolve-radial 2.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+                }
+                
+                .animate-slide-up {
+                    animation: slide-up 0.8s ease-out forwards;
+                }
+                
+                .animate-gradient {
+                    background-size: 200% 200%;
+                    animation: gradient 3s ease infinite;
+                }
+                
+                .animate-float-slow {
+                    animation: float-slow 12s ease-in-out infinite;
+                }
+                
+                .animate-float-medium {
+                    animation: float-medium 8s ease-in-out infinite;
+                }
+                
+                .animate-float-fast {
+                    animation: float-fast 6s ease-in-out infinite;
+                }
+                
+                /* Enhanced particle styles */
+                .modern-particle {
+                    position: absolute;
+                    width: 3px;
+                    height: 3px;
+                    background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(59,130,246,0.4) 50%, transparent 100%);
+                    border-radius: 50%;
+                    animation: float-slow linear infinite;
+                    box-shadow: 0 0 6px rgba(255,255,255,0.3);
+                }
+                
+                .particles-fallback {
+                    pointer-events: none;
+                }
+                
+                /* Particles.js container styles */
+                #particles-js {
+                    position: absolute !important;
+                    top: 0 !important;
+                    left: 0 !important;
+                    width: 100% !important;
+                    height: 100% !important;
+                    pointer-events: none;
+                }
+                
+                #particles-js canvas {
+                    position: absolute !important;
+                    top: 0 !important;
+                    left: 0 !important;
+                    width: 100% !important;
+                    height: 100% !important;
+                    pointer-events: auto;
+                }
+                
+                /* Mobile optimizations */
+                @media (max-width: 768px) {
+                    .modern-particle {
+                        width: 2px;
+                        height: 2px;
+                    }
+                    
+                    #particles-js {
+                        opacity: 0.3 !important;
+                    }
+                    
+                    .animate-dissolve-pixelate,
+                    .animate-dissolve-waves,
+                    .animate-dissolve-radial {
+                        animation-duration: 2s;
+                    }
+                    
+                    /* Fallback for mobile browsers that don't support clip-path */
+                    .animate-dissolve-pixelate {
+                        animation: dissolve-pixelate-mobile 2s ease-out;
+                    }
+                    
+                    .animate-dissolve-waves {
+                        animation: dissolve-waves-mobile 2s ease-out;
+                    }
+                    
+                    .animate-dissolve-radial {
+                        animation: dissolve-radial-mobile 2s ease-out;
+                    }
+                }
+                
+                /* Mobile fallback animations */
+                @keyframes dissolve-pixelate-mobile {
+                    0% { opacity: 0.3; transform: scale(1.1) translateY(-20px); filter: blur(5px); }
+                    100% { opacity: 1; transform: scale(1.05) translateY(0); filter: blur(0px); }
+                }
+                
+                @keyframes dissolve-waves-mobile {
+                    0% { opacity: 0.3; transform: scale(1.1) translateX(-30px); filter: blur(6px); }
+                    100% { opacity: 1; transform: scale(1.05) translateX(0); filter: blur(0px); }
+                }
+                
+                @keyframes dissolve-radial-mobile {
+                    0% { opacity: 0.2; transform: scale(1.15) rotate(5deg); filter: blur(8px); }
+                    100% { opacity: 1; transform: scale(1.05) rotate(0deg); filter: blur(0px); }
+                }
+                
+                /* Performance optimizations */
+                .hero-slider * {
+                    will-change: transform, opacity;
+                }
+                
+                /* Smooth scrollbar */
+                ::-webkit-scrollbar {
+                    width:10px;
+                    background: transparent;
+                }
+                
+                /* Enhanced backdrop blur support */
+                @supports (backdrop-filter: blur(20px)) {
+                    .backdrop-blur-xl {
+                        backdrop-filter: blur(20px);
+                    }
+                    .backdrop-blur-2xl {
+                        backdrop-filter: blur(40px);
+                    }
+                }
+                
+                /* Browser support for clip-path */
+                @supports not (clip-path: circle(50%)) {
+                    .animate-dissolve-pixelate {
+                        animation: dissolve-pixelate-mobile 2.5s ease-out;
+                    }
+                    
+                    .animate-dissolve-waves {
+                        animation: dissolve-waves-mobile 2.8s ease-out;
+                    }
+                    
+                    .animate-dissolve-radial {
+                        animation: dissolve-radial-mobile 2.2s ease-out;
+                    }
+                }
